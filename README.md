@@ -1,8 +1,11 @@
 # Arabic Claim Analysis and Evidence Retrieval System with Speech Input
 
-Open the [current annotated notebook](Arabic_Misinformation_Agentic_Pipeline.ipynb).
-It has 193 cells, including a Markdown explanation immediately above each code
-cell. The original 95-cell notebook is a separate file.
+Open the [current notebook](Arabic_Misinformation_Agentic_Pipeline_overnight.ipynb).
+It has 204 cells and extends the earlier 193-cell notebook with augmented
+training, per-class thresholds, a frozen-embedding comparison and a verdict layer.
+The [earlier notebook](https://github.com/janashams/Arabic_Misinformation_NLP/blob/Arabic-Misinformation-version-1/Arabic_Misinformation_Agentic_Pipeline.ipynb)
+is on the `Arabic-Misinformation-version-1` branch. The 2026-12-18 results below
+predate these additions.
 
 The notebook includes **Module 07 — Agentic AI Integration**: an Autonomous
 Supervisor that searches the internal corpus first, escalates to real online
